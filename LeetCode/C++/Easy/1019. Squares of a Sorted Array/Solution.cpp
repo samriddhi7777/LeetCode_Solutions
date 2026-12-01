@@ -2,53 +2,23 @@ class Solution {
 public:
     vector<int> sortedSquares(vector<int>& nums) {
         int n = nums.size();
+        vector<int> result(n);
 
-        vector<int> neg;
-        vector<int> pos;
+        int left = 0;
+        int right = n -1;
 
-        for(int i = 0; i < n; i++){
-            if(nums[i] < 0)
-                neg.push_back(nums[i]);
+        for(int i = n - 1; i >=0; i--){
+            if(abs(nums[left]) > abs(nums[right])){
+               result[i] = nums[left] * nums[left];
+               left++;
+
             
-            else
-                pos.push_back(nums[i]);
-            
         }
-        for(int i = 0; i < neg.size(); i++ ){
-            neg[i] = neg[i] * neg[i];
-        }
-        reverse(neg.begin(), neg.end());
-
-        for(int i = 0; i < pos.size(); i++){
-            pos[i] = pos[i] * pos[i];
-        }
-        vector<int> result;
-        int i = 0;
-        int j = 0;
-
-        while(i < neg.size() && j < pos.size()){
-            if(neg[i] <= pos[j]){
-               result.push_back(neg[i]);
-               i++;
-
-            }
         else{
-            result.push_back(pos[j]);
-            j++;
+            result[i] = nums[right] * nums[right];
+            right--;
         }
-        }
-        while(i < neg.size()){
-            result.push_back(neg[i]);
-            i++;
-        }
-        while(j < pos.size()){
-            result.push_back(pos[j]);
-            j++;
-        }
-        return result;
-   
-
-        
     }
-
+        return result;
+    }
 };
