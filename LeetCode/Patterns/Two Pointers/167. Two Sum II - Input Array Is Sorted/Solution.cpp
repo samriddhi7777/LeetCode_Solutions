@@ -15,7 +15,7 @@ public:
                 right--;
             }
         }
-        return {};
+        return{};
         
     }
 };
