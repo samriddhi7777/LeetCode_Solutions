@@ -11,7 +11,7 @@ Track your progress on the NeetCode 150 roadmap practice problems.
 
 ### 📂 Arrays & Hashing
 - [x] [Contains Duplicate](./Java/Easy/217. Contains Duplicate/)
-- [x] [Valid Anagram](./C++/Easy/242. Valid Anagram/)
+- [x] [Valid Anagram](./Java/Easy/242. Valid Anagram/)
 - [x] [Two Sum](./C++/Easy/1. Two Sum/)
 - [x] [Group Anagrams](./C++/Medium/49. Group Anagrams/)
 - [x] [Top K Frequent Elements](./C++/Medium/347. Top K Frequent Elements/)
