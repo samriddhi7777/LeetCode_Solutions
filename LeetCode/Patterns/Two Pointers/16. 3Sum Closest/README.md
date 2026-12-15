@@ -2,14 +2,14 @@
 
 🔗 [Problem Link](https://leetcode.com/problems/3sum-closest/)
 
-![Difficulty](https://img.shields.io/badge/Difficulty-Medium-orange) ![Language](https://img.shields.io/badge/Language-C++-blue)
+![Difficulty](https://img.shields.io/badge/Difficulty-Medium-orange) ![Language](https://img.shields.io/badge/Language-Java-blue)
 
 ### 💡 Tags
 Array, Two Pointers, Sorting
 
 ### 🚀 Performance
-- **Runtime:** 14 ms
-- **Memory:** 14 MB
+- **Runtime:** N/A
+- **Memory:** N/A
 
 ---
 
