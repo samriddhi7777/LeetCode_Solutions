@@ -128,7 +128,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 
 ### 📂 MODULE  3.9: ADVANCED ARRAY QUESTIONS Co
 - [x] [Container With Most Water](./C++/Medium/11. Container With Most Water/)
-- [x] [3Sum](./C++/Medium/15. 3Sum/)
+- [x] [3Sum](./Java/Medium/15. 3Sum/)
 - [x] [Kth Largest Element in an Array](./C++/Medium/215. Kth Largest Element in an Array/)
 - [ ] Find the Duplicate Number
 - [x] [Next Greater Element I](./C++/Easy/496. Next Greater Element I/)
@@ -154,7 +154,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [ ] Subarray Sums Divisible by K
 - [ ] Subsets
 - [x] [Two Sum](./C++/Easy/1. Two Sum/)
-- [x] [3Sum](./C++/Medium/15. 3Sum/)
+- [x] [3Sum](./Java/Medium/15. 3Sum/)
 - [ ] 4Sum
 - [x] [Subarray Sum Equals K](./C++/Medium/560. Subarray Sum Equals K/)
 - [ ] Subarray Product Less Than K

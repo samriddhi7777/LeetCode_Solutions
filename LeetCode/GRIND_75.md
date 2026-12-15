@@ -18,7 +18,7 @@ Track your progress on the Grind 75 coding interview preparation list.
 - [x] [Maximum Product Subarray](./C++/Medium/152. Maximum Product Subarray/)
 - [x] [Find Minimum in Rotated Sorted Array](./C++/Medium/153. Find Minimum in Rotated Sorted Array/)
 - [x] [Search in Rotated Sorted Array](./C++/Medium/33. Search in Rotated Sorted Array/)
-- [x] [3Sum](./C++/Medium/15. 3Sum/)
+- [x] [3Sum](./Java/Medium/15. 3Sum/)
 - [x] [Container With Most Water](./C++/Medium/11. Container With Most Water/)
 
 ### 📂 Binary
